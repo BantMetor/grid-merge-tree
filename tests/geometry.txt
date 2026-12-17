@@ -1,0 +1,4 @@
+grid profiles and degree bounds: 5039
+leaf orders and supports: 15016
+separated point-pair levels: 289434
+(m, h, optimum path, lower bound): [(1, 2, '39/32', '81/128'), (2, 1, '39/16', '81/64')]

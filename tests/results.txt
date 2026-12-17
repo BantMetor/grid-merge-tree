@@ -1,0 +1,2 @@
+exhaustive permutations=5913 sum_checks=12935864
+ok trees=6273 updates=4644115 sum_checks=13235034 prefix_visits_checked=218178
